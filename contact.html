@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – Dalcox Seafood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <ul class="top-bar-info">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="mailto:sales3@dalcox.com">sales3@dalcox.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+13059269798">+1 (305) 926-9798</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>11625 NW 71st PL, Parkland, FL 33076 USA</span>
+          </li>
+        </ul>
+        <a href="contact.html" class="top-bar-cta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span data-i18n="top_quote">Request Quote</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="main-nav-wrap">
+      <div class="container main-nav-inner">
+        <a href="index.html" class="brand-logo" aria-label="Dalcox Seafood Home">
+          <img src="assets/img/logo-dalcox-seafood.png" alt="Dalcox Seafood">
+        </a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+
+        <div class="nav-right" id="navRight">
+          <ul class="nav-menu">
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+            <li><a href="products.html" data-i18n="nav_products">Products</a></li>
+            <li><a href="logistics.html" data-i18n="nav_logistics">Logistics</a></li>
+            <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact Us</a></li>
+          </ul>
+          <a href="contact.html" class="nav-quote-circle" title="Request a Quote" aria-label="Request a Quote">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner" style="background-image: url('assets/img/cold-storage.jpg');">
+    <div class="container page-banner-inner">
+      <h1 data-i18n="contact_banner">Contact Us</h1>
+      <div class="breadcrumb-box">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <span>&gt;</span>
+        <span data-i18n="contact_bc">Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quote Form -->
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow" data-i18n="contact_eyebrow">Get in Touch</span>
+      <h2 class="section-title" data-i18n="contact_title">Request a Wholesale Quote</h2>
+      <p class="section-subtitle" style="margin-bottom: 36px;" data-i18n="contact_subtitle">Tell us which products, presentations, and volumes you need. Our sales team will respond promptly with availability and pricing.</p>
+
+      <div class="contact-grid">
+        <form class="quote-form" id="quoteForm">
+          <div class="form-group">
+            <label for="qName" data-i18n="form_name">Your Name *</label>
+            <input type="text" id="qName" required>
+          </div>
+          <div class="form-group">
+            <label for="qCompany" data-i18n="form_company">Company / Business Name</label>
+            <input type="text" id="qCompany">
+          </div>
+          <div class="form-group">
+            <label for="qEmail" data-i18n="form_email">Email Address *</label>
+            <input type="email" id="qEmail" required>
+          </div>
+          <div class="form-group">
+            <label for="qPhone" data-i18n="form_phone">Phone / WhatsApp</label>
+            <input type="tel" id="qPhone">
+          </div>
+          <div class="form-group">
+            <label for="productSelect" data-i18n="form_product">Product of Interest *</label>
+            <select id="productSelect">
+              <option value="all" data-i18n="form_opt_all">General Seafood Quote</option>
+              <option value="mahi" data-i18n="form_opt_mahi">Mahi Mahi Frozen (6 oz &amp; 8 oz)</option>
+              <option value="salmon" data-i18n="form_opt_salmon">Salmon Frozen (6 oz &amp; 8 oz)</option>
+              <option value="tuna" data-i18n="form_opt_tuna">Tuna Frozen (Loins &amp; Steaks)</option>
+              <option value="shrimp-tail-on" data-i18n="form_opt_shrimp_on">Shrimp Vannamei Raw P&amp;D Tail On (10 lb)</option>
+              <option value="shrimp-tail-off" data-i18n="form_opt_shrimp_off">Shrimp Vannamei Raw P&amp;D Tail Off (10 lb)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="qMessage" data-i18n="form_message">Message / Estimated Volume *</label>
+            <textarea id="qMessage" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" data-i18n="form_submit">Send Quote Request</button>
+          <div class="form-status" id="formStatus" data-i18n="form_success">Thank you! Your email client has been opened with your quote request for sales3@dalcox.com. You can also reach us directly by phone or WhatsApp.</div>
+        </form>
+
+        <div>
+          <div class="contact-info-box">
+            <h3 data-i18n="info_title">Direct Sales &amp; Pickup Info</h3>
+            <p data-i18n="info_desc">Reach out to our Florida team for current price sheets, availability, and pickup scheduling.</p>
+            <ul class="contact-info-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <div>
+                  <strong>Email:</strong><br>
+                  <a href="mailto:sales3@dalcox.com">sales3@dalcox.com</a> / <a href="mailto:freddy@dalcox.com">freddy@dalcox.com</a>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <strong>Sales / Pickup:</strong><br>
+                  <a href="tel:+13059269798">+1 (305) 926-9798</a> / <a href="tel:+19545202937">+1 (954) 520-2937</a>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong data-i18n="info_address_label">Warehouse / Pickup Address</strong><br>
+                  11625 NW 71st PL, Parkland, FL 33076 USA
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <iframe
+            class="map-frame"
+            title="Dalcox Seafood Location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=11625+NW+71st+PL,+Parkland,+FL+33076+USA&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="footer-logo" aria-label="Dalcox Seafood">
+        <img src="assets/img/logo-dalcox-seafood.png" alt="Dalcox Seafood">
+      </a>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="https://dalcox.com" target="_blank" rel="noopener">Dalcox Produce</a>
+          <a href="about.html" data-i18n="nav_about">About Us</a>
+          <a href="products.html" data-i18n="nav_products">Products</a>
+          <a href="logistics.html" data-i18n="nav_logistics">Logistics</a>
+          <a href="contact.html" data-i18n="nav_contact">Contact Us</a>
+        </div>
+        <div data-i18n="footer_copy">© Dalcox Seafood – All Rights Reserved, United States of America</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Language Switcher -->
+  <div class="lang-floater" role="group" aria-label="Language Switcher">
+    <button type="button" class="lang-btn active" data-lang="en">🇺🇸 EN</button>
+    <button type="button" class="lang-btn" data-lang="es">🇪🇸 ES</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
