@@ -123,11 +123,14 @@ const TRANSLATIONS = {
     form_phone: "Phone / WhatsApp",
     form_product: "Product of Interest *",
     form_opt_all: "General Seafood Quote",
+    form_opt_shrimp_hlso: "Vannamei Shrimp HLSO (Headless Shell-On)",
+    form_opt_shrimp_on: "Vannamei Shrimp Raw P&D Tail On (10 lb / Retail)",
+    form_opt_shrimp_off: "Vannamei Shrimp Raw P&D Tail Off (10 lb / Retail)",
+    form_opt_lobster: "Caribbean Spiny Lobster Tail (Panulirus argus)",
+    form_opt_snapper: "Southern Red Snapper (Lutjanus purpureus)",
     form_opt_mahi: "Mahi Mahi Frozen (6 oz & 8 oz)",
     form_opt_salmon: "Salmon Frozen (6 oz & 8 oz)",
     form_opt_tuna: "Tuna Frozen (Loins & Steaks)",
-    form_opt_shrimp_on: "Shrimp Vannamei Raw P&D Tail On (10 lb)",
-    form_opt_shrimp_off: "Shrimp Vannamei Raw P&D Tail Off (10 lb)",
     form_message: "Message / Estimated Volume *",
     form_submit: "Send Quote Request",
     form_success: "Thank you! Your email client has been opened with your quote request for sales3@dalcox.com. You can also reach us directly by phone or WhatsApp.",
@@ -262,11 +265,14 @@ const TRANSLATIONS = {
     form_phone: "Teléfono / WhatsApp",
     form_product: "Producto de Interés *",
     form_opt_all: "Cotización General de Mariscos",
+    form_opt_shrimp_hlso: "Camarón Vannamei HLSO (Sin Cabeza con Cáscara)",
+    form_opt_shrimp_on: "Camarón Vannamei Crudo P&D Tail On (10 lb / Minorista)",
+    form_opt_shrimp_off: "Camarón Vannamei Crudo P&D Tail Off (10 lb / Minorista)",
+    form_opt_lobster: "Cola de Langosta Espinosa Caribeña (Panulirus argus)",
+    form_opt_snapper: "Pargo Rojo de Surinam (Lutjanus purpureus)",
     form_opt_mahi: "Mahi Mahi Congelado (6 oz y 8 oz)",
     form_opt_salmon: "Salmón Congelado (6 oz y 8 oz)",
     form_opt_tuna: "Atún Congelado (Lomos y Filetes)",
-    form_opt_shrimp_on: "Camarón Vannamei Crudo P&D Tail On (10 lb)",
-    form_opt_shrimp_off: "Camarón Vannamei Crudo P&D Tail Off (10 lb)",
     form_message: "Mensaje / Volumen Estimado *",
     form_submit: "Enviar Solicitud de Cotización",
     form_success: "¡Gracias! Se abrió tu cliente de correo con la solicitud para sales3@dalcox.com. También puedes escribirnos por teléfono o WhatsApp.",
@@ -366,26 +372,78 @@ const PRODUCT_DETAILS = {
     image: "assets/img/scene-shrimp.jpg",
     quoteParam: "shrimp-tail-on",
     en: {
-      title: "SHRIMP",
-      desc: "Frozen Vannamei White Shrimp Raw P&D packed in 10 lb boxes. Available in Tail On (16-20 to 41-50) and Tail Off (16-20, 26-30, 31-35).",
+      title: "VANNAMEI SHRIMP",
+      desc: "Farm-raised Vannamei White Shrimp in large commercial sizes. Offered in Headless Shell-On (HLSO) and Value-Added Raw P&D (Tail On & Tail Off) in retail bags and 10 lb restaurant boxes.",
       nutri: [
         ["Energy", "85 kcal"],
         ["Protein", "20.1 g"],
-        ["Total Fat", "0.5 g"],
-        ["Packaging", "Boxes x 10 Lb"]
+        ["Presentations", "HLSO, P&D T-ON & T-OFF"],
+        ["Packaging", "Retail Bags & 10 Lb Boxes"]
       ],
-      origin: "Tail On & Off • Year-Round"
+      origin: "Farm-Raised • Year-Round"
     },
     es: {
-      title: "CAMARONES",
-      desc: "Camarón Blanco Vannamei Crudo P&D empacado en cajas de 10 lb. Disponible en Tail On (16-20 a 41-50) y Tail Off (16-20, 26-30, 31-35).",
+      title: "CAMARÓN VANNAMEI",
+      desc: "Langostino blanco de criadero en tallas grandes. Disponible en Headless Shell-On (HLSO) y Valor Agregado Crudo P&D (con cola y sin cola) en bolsas minoristas y cajas de 10 lb para restaurantes.",
       nutri: [
         ["Energía", "85 kcal"],
         ["Proteínas", "20.1 g"],
-        ["Grasa Total", "0.5 g"],
-        ["Empaque", "Cajas x 10 Lb"]
+        ["Presentaciones", "HLSO, P&D T-ON y T-OFF"],
+        ["Empaque", "Bolsas Minorista y Cajas 10 Lb"]
       ],
-      origin: "Tail On & Off • Todo el año"
+      origin: "De Criadero • Todo el año"
+    }
+  },
+  lobster: {
+    image: "assets/img/scene-lobster.jpg",
+    quoteParam: "lobster",
+    en: {
+      title: "CARIBBEAN SPINY LOBSTER TAIL",
+      desc: "Wild-caught Caribbean Spiny Lobster Tail (Panulirus argus). Clawless species with rich, sweet white tail meat, prized for premium foodservice and wholesale.",
+      nutri: [
+        ["Energy", "89 kcal"],
+        ["Protein", "19.0 g"],
+        ["Total Fat", "0.9 g"],
+        ["Species", "Panulirus argus"]
+      ],
+      origin: "Caribbean • Year-Round"
+    },
+    es: {
+      title: "COLA DE LANGOSTA CARIBEÑA",
+      desc: "Cola de Langosta Espinosa Caribeña (Panulirus argus). Especie sin tenazas cuya carne blanca se concentra en la cola, reconocida por su sabor superior.",
+      nutri: [
+        ["Energía", "89 kcal"],
+        ["Proteínas", "19.0 g"],
+        ["Grasa Total", "0.9 g"],
+        ["Especie", "Panulirus argus"]
+      ],
+      origin: "Caribe • Todo el año"
+    }
+  },
+  snapper: {
+    image: "assets/img/scene-snapper.jpg",
+    quoteParam: "snapper",
+    en: {
+      title: "SOUTHERN RED SNAPPER",
+      desc: "Southern Red Snapper from Suriname (Lutjanus purpureus), a prized marine fish from the northern Brazil and Guianas shelf known for its firm, sweet white flesh.",
+      nutri: [
+        ["Energy", "100 kcal"],
+        ["Protein", "20.5 g"],
+        ["Total Fat", "1.3 g"],
+        ["Species", "Lutjanus purpureus"]
+      ],
+      origin: "Suriname / Guianas • Year-Round"
+    },
+    es: {
+      title: "PARGO ROJO DE SURINAM",
+      desc: "Pargo colorado de Surinam (Lutjanus purpureus), pez marino muy apreciado por la calidad de su carne blanca, proveniente del norte de Brasil y las Guayanas.",
+      nutri: [
+        ["Energía", "100 kcal"],
+        ["Proteínas", "20.5 g"],
+        ["Grasa Total", "1.3 g"],
+        ["Especie", "Lutjanus purpureus"]
+      ],
+      origin: "Surinam / Guayanas • Todo el año"
     }
   }
 };
